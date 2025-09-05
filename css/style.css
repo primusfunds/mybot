@@ -1,0 +1,455 @@
+/*
+header begins
+*/
+.logo{
+    height: 60px!important;
+    width: 100%!important;
+}
+.mayor{
+    border: 1px solid white!important;
+    padding: 1px 10px;
+    background-color: white;
+    border-radius: 20px;
+}
+.mayor input{
+    outline-color: white!important;
+    width: 100%;
+    border: 1px solid white;
+}
+#hero{
+    margin-top: 80px;
+}
+#hero img{
+    height: 500px;
+}
+span{
+    width: 100%;
+    height: auto;
+    float: left;
+    text-align: center;
+    font-size: 25px;
+    padding: 20px 0;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: green;
+}
+.about ul{
+    padding-left: 0;
+}
+.about ul li{
+    list-style: none;
+    padding: 3px 0;
+}
+.about a{
+    border: 1px solid green;
+    color: green;
+}
+.about a:hover{
+    border: 1px solid green;
+    color: white;
+    background-color: green;
+}
+.design{
+    transform: rotate(180deg);
+}
+/*about section ends
+==============================
+services begins
+*/
+.umera .amy img{
+    width: 40px;
+    height: 40px;
+    margin-top: 20px;
+    border-radius: 100px;
+}
+.umera .amy h4{
+    margin-top: 20px;
+}
+.umera .amy h4 a{
+    color: green;
+    text-decoration: none;
+}
+.umera .amy{
+    padding: 20px;
+    background-color: white;
+    border-radius: 7px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+}
+.umera .amy:hover{
+    background-color: green;
+    color: white;
+    cursor: alias;
+}
+.umera .amy:hover h4{
+    color: white;
+}
+.umera .am:hover a{
+    background-color: green;
+    color: white;
+}
+/*
+services ends
+==================================
+product begins
+*/
+.loveth .uzoamaka{
+    width: 100%;
+    background-color: whitesmoke;
+    text-align: center;
+}
+.loveth .uzoamaka img{
+    height: 200px;
+clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 100%, 0 70%);}
+.loveth .uzoamaka h5{
+    color: green;
+}
+.uzoamaka:hover{
+    background-color: green;
+    color: white;
+    cursor: alias;
+}
+.uzoamaka:hover h5{
+    color: white;
+}
+.uzoamaka:hover a{
+    background-color: green;
+    color: white;
+    border: 1px solid white;
+}
+/*
+product ends
+================================
+portfolio begins
+*/
+.udoka .goods{
+    padding: 0;
+}
+.udoka .goods .sam{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+}
+.udoka .goods .sam:hover{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+    animation: emma 1s linear forwards;
+}
+.udoka .goods .sam .cont{
+    width: 100%;
+    height: 60px;
+    background-color: green;
+    margin-top: 140px;
+    float: left;
+    opacity: 0.85;
+    display: none;
+}
+.cont p{
+    width: 60%;
+    float: left;
+    padding-left: 10px;
+    margin-top: 12px;
+    color: white;
+    font-weight: 600;
+}
+.cont a{
+    padding: 3px 7px;
+    border: 1px solid white;
+    margin-top: 5px;
+    line-height: 3.5em;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+.udoka .goods .sam:hover .cont{
+    display: block;
+}
+@keyframes emma {
+    from { background-size: 600px;}
+    to{ background-size: 800px;}
+}
+.udoka .goods .ada{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+}
+.udoka .goods .ada:hover{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+    animation: emma 1s linear forwards;
+}
+.udoka .goods .ada .cont{
+    width: 100%;
+    height: 60px;
+    background-color: green;
+    margin-top: 140px;
+    float: left;
+    opacity: 0.85;
+    display: none;
+}
+.cont p{
+    width: 60%;
+    float: left;
+    padding-left: 10px;
+    margin-top: 12px;
+    color: white;
+    font-weight: 600;
+}
+.cont a{
+    padding: 3px 7px;
+    border: 1px solid white;
+    margin-top: 5px;
+    line-height: 3.5em;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+.udoka .goods .ada:hover .cont{
+    display: block;
+}
+@keyframes emma {
+    from { background-size: 600px;}
+    to{ background-size: 800px;}
+}
+.udoka .goods .kola{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+}
+.udoka .goods .kola:hover{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+    animation: emma 1s linear forwards;
+}
+.udoka .goods .kola .cont{
+    width: 100%;
+    height: 60px;
+    background-color: green;
+    margin-top: 140px;
+    float: left;
+    opacity: 0.85;
+    display: none;
+}
+.cont p{
+    width: 60%;
+    float: left;
+    padding-left: 10px;
+    margin-top: 12px;
+    color: white;
+    font-weight: 600;
+}
+.cont a{
+    padding: 3px 7px;
+    border: 1px solid white;
+    margin-top: 5px;
+    line-height: 3.5em;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+.udoka .goods .kola:hover .cont{
+    display: block;
+}
+@keyframes emma {
+    from { background-size: 600px;}
+    to{ background-size: 800px;}
+}
+.udoka .goods .jim{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+}
+.udoka .goods .jim:hover{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+    animation: emma 1s linear forwards;
+}
+.udoka .goods .jim .cont{
+    width: 100%;
+    height: 60px;
+    background-color: green;
+    margin-top: 140px;
+    float: left;
+    opacity: 0.85;
+    display: none;
+}
+.cont p{
+    width: 60%;
+    float: left;
+    padding-left: 10px;
+    margin-top: 12px;
+    color: white;
+    font-weight: 600;
+}
+.cont a{
+    padding: 3px 7px;
+    border: 1px solid white;
+    margin-top: 5px;
+    line-height: 3.5em;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+.udoka .goods .jim:hover .cont{
+    display: block;
+}
+@keyframes emma {
+    from { background-size: 600px;}
+    to{ background-size: 800px;}
+}  
+.udoka .goods .boss{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio5.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+}
+.udoka .goods .boss:hover{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio5.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+    animation: emma 1s linear forwards;
+}
+.udoka .goods .boss .cont{
+    width: 100%;
+    height: 60px;
+    background-color: green;
+    margin-top: 140px;
+    float: left;
+    opacity: 0.85;
+    display: none;
+}
+.cont p{
+    width: 60%;
+    float: left;
+    padding-left: 10px;
+    margin-top: 12px;
+    color: white;
+    font-weight: 600;
+}
+.cont a{
+    padding: 3px 7px;
+    border: 1px solid white;
+    margin-top: 5px;
+    line-height: 3.5em;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+.udoka .goods .boss:hover .cont{
+    display: block;
+}
+@keyframes emma {
+    from { background-size: 600px;}
+    to{ background-size: 800px;}
+}  
+.udoka .goods .ella{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio6.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+}
+.udoka .goods .ella:hover{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/portfolio6.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+    animation: emma 1s linear forwards;
+}
+.udoka .goods .ella .cont{
+    width: 100%;
+    height: 60px;
+    background-color: green;
+    margin-top: 140px;
+    float: left;
+    opacity: 0.85;
+    display: none;
+}
+.cont p{
+    width: 60%;
+    float: left;
+    padding-left: 10px;
+    margin-top: 12px;
+    color: white;
+    font-weight: 600;
+}
+.cont a{
+    padding: 3px 7px;
+    border: 1px solid white;
+    margin-top: 5px;
+    line-height: 3.5em;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+.udoka .goods .ella:hover .cont{
+    display: block;
+}
+@keyframes emma {
+    from { background-size: 600px;}
+    to{ background-size: 800px;}
+}  
+/*
+portfolio ends
+===================================
+contact us beging
+*/
+.maps .ella{
+    padding: 20px;
+    border-top: 3px solid green;
+    border-bottom: 3px solid green;
+    box-shadow: 0 3px 3px 2px gainsboro;
+}
+.mapping{
+    height: 300px;
+}
+.maps .ella h4{
+    color: green;
+}
